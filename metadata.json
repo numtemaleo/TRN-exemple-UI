@@ -1,0 +1,7 @@
+{
+  "name": "GLM Morphique UI",
+  "description": "A futuristic, glassmorphism-based interface for the GLM Morphique AGI system, visualizing internal thought processes, memory, and ethics in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
